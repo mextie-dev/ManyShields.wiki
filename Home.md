@@ -6,25 +6,25 @@ Shields:
 
 50 durability, low cooldown, 3, very low enchantability, 2, uses planks to repair
 
-`P = any planks`
-`L = any log`
-`┌───┐`
-`│PLP│`
-`│PPP│`
-`│ P │`
-`└───┘`
+P = any planks
+L = any log
+┌───┐
+│PLP│
+│PPP│
+│ P │
+└───┘
 
 - Stone Shield
 
 113 durability, very high cooldown, 13, low enchantability, 4, uses cobblestone to repair
 
-`C = cobblestone`
-`S = stone`
-`┌───┐`
-`│CSC│`
-`│CCC│`
-`│ C │`
-`└───┘`
+C = cobblestone
+S = stone
+- ┌───┐
+- │CSC│
+- │CCC│
+- │ C │
+- └───┘`
 
 - Copper Shield
 
